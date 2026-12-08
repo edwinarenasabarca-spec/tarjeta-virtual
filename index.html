@@ -603,6 +603,18 @@
       padding: 0 8px;
     }
 
+    /* Flores decorativas (borde.png) sobre la parte inferior de la foto */
+    .arch-flowers {
+      position: absolute;
+      left: 50%;
+      bottom: -3%;
+      width: 108%;
+      height: auto;
+      transform: translateX(-50%);
+      pointer-events: none;
+      z-index: 2;
+    }
+
     .arch-photo {
       width: 100%;
       height: auto;
@@ -1395,6 +1407,7 @@
     <!-- Foto en arco de los novios -->
     <div class="arch-photo-wrapper">
       <img class="arch-photo" src="1 (141 de 157).jpg" alt="Karen Melissa y Mario">
+      <img class="arch-flowers" src="borde.png" alt="" aria-hidden="true">
     </div>
 
     <!-- Padres y Padrinos -->
