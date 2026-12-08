@@ -603,17 +603,25 @@
       padding: 0 8px;
     }
 
-    /* Flores decorativas (borde.png) sobre la parte inferior de la foto */
+    /* Flores decorativas (borde.png): una rama a cada lado, abajo de la foto.
+       Ajusta --flor-ancho / --flor-abajo / --flor-lado si quieres moverlas. */
+    .arch-photo-wrapper {
+      --flor-ancho: 34%;
+      --flor-abajo: 1%;
+      --flor-lado: 0%;
+    }
+
     .arch-flowers {
       position: absolute;
-      left: 50%;
-      bottom: -3%;
-      width: 108%;
+      bottom: var(--flor-abajo);
+      width: var(--flor-ancho);
       height: auto;
-      transform: translateX(-50%);
       pointer-events: none;
       z-index: 2;
     }
+
+    .arch-flowers.left  { left: var(--flor-lado); }
+    .arch-flowers.right { right: var(--flor-lado); transform: scaleX(-1); }
 
     .arch-photo {
       width: 100%;
@@ -1407,7 +1415,8 @@
     <!-- Foto en arco de los novios -->
     <div class="arch-photo-wrapper">
       <img class="arch-photo" src="1 (141 de 157).jpg" alt="Karen Melissa y Mario">
-      <img class="arch-flowers" src="borde.png" alt="" aria-hidden="true">
+      <img class="arch-flowers left" src="borde.png" alt="" aria-hidden="true">
+      <img class="arch-flowers right" src="borde.png" alt="" aria-hidden="true">
     </div>
 
     <!-- Padres y Padrinos -->
