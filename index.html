@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#c98863" id="theme-color-meta">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <title>Nuestra Boda - Miluska &amp; Juan Rosvelt</title>
+  <title>Nuestra Boda - Karen Melissa &amp; Mario</title>
   
   <!-- Importación de fuentes desde Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -163,7 +163,7 @@
       transform: translate(-50%, -18%) !important;
     }
 
-    /* Iniciales "MR" en la tarjeta del sobre */
+    /* Iniciales "KM" en la tarjeta del sobre */
     .monogram-envelope {
       font-family: var(--script);
       font-size: clamp(1.75rem, 6vw, 3.1rem);
@@ -259,7 +259,7 @@
       position: absolute;
     }
 
-    /* Texto "MR" dentro del sello de lacre */
+    /* Texto "KM" dentro del sello de lacre */
     .wax-seal span {
       font-family: var(--script);
       color: #e8b998;
@@ -1223,7 +1223,11 @@
   <!-- =========================================================
        AUDIO DE FONDO (GESTIONADO CON RESPALDO INTELIGENTE EN JS)
        ========================================================= -->
-  <audio id="wedding-audio" src="musica.mp3" loop preload="auto"></audio>
+  <!-- Fondo musical: video de YouTube oculto (https://www.youtube.com/watch?v=OztF4T5FSnQ). El <audio> queda solo como respaldo sin conexión -->
+  <div style="position:fixed;left:-10px;top:-10px;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden" aria-hidden="true">
+    <div id="yt-music-player"></div>
+  </div>
+  <audio id="wedding-audio" loop preload="none"></audio>
 
   <!-- =========================================================
        PANTALLA DE BIENVENIDA (SOBRE INTERACTIVO)
@@ -1238,7 +1242,7 @@
 
       <!-- Capa 2: Tarjeta interior y fotos tipo Polaroid dentro del sobre -->
       <div class="envelope-card">
-        <div class="monogram-envelope">MR</div>
+        <div class="monogram-envelope">KM</div>
         <div class="polaroids-container">
           <div class="polaroid polaroid-left">
             <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80" alt="Foto de los novios 1">
@@ -1254,18 +1258,18 @@
 
       <!-- Capa 4: Sello de lacre interactivo para abrir la invitación -->
       <button class="wax-seal" id="open-envelope-btn" title="Abrir invitación" aria-label="Abrir invitación">
-        <span>MR</span>
+        <span>KM</span>
       </button>
     </div>
   </div>
 
   <!-- =========================================================
-       PORTADA PRINCIPAL (HERO) - FECHA: 27.11.26
+       PORTADA PRINCIPAL (HERO) - FECHA: 31.01.27
        ========================================================= -->
   <header class="hero-section">
-    <div class="hero-monogram">MR</div>
+    <div class="hero-monogram">KM</div>
     <h2 class="hero-subtitle">Nos Casamos</h2>
-    <div class="hero-date">27.11.26</div>
+    <div class="hero-date">31.01.27</div>
   </header>
 
   <!-- =========================================================
@@ -1284,7 +1288,7 @@
     </button>
 
     <!-- Nombres de los novios -->
-    <h1 class="couple-names">Miluska <span class="amp">&amp;</span> Juan Rosvelt</h1>
+    <h1 class="couple-names">Karen Melissa <span class="amp">&amp;</span> Mario</h1>
 
     <!-- Ramo de flores ornamental en SVG -->
     <svg class="floral-divider" viewBox="0 0 260 95" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1339,7 +1343,11 @@
 
     <!-- Frase romántica -->
     <p class="quote-text">
-      “Dios hizo coincidir nuestros caminos y unió nuestros corazones en su perfecto amor. Hoy celebramos la bendición de compartir una vida juntos, fortalecidos por la fe y la esperanza.”
+      “Dios hizo coincidir nuestros caminos y unió nuestros corazones en su perfecto amor. Hoy celebramos la bendición de compartir una vida juntos, fortalecidos por la fe y esperanza.”
+    </p>
+    <p class="quote-text" style="font-style:italic;margin-top:-10px">
+      «Cordón de tres dobleces no se rompe pronto.»<br>
+      <span style="font-style:normal;letter-spacing:2px;font-size:0.85em;color:var(--text-gold)">Eclesiastés 4:12</span>
     </p>
 
     <!-- Reloj de cuenta regresiva -->
@@ -1367,7 +1375,7 @@
 
     <!-- Foto en arco de los novios -->
     <div class="arch-photo-wrapper">
-      <img class="arch-photo" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80" alt="Miluska y Juan Rosvelt">
+      <img class="arch-photo" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80" alt="Karen Melissa y Mario">
     </div>
 
     <!-- Padres y Padrinos -->
@@ -1378,11 +1386,11 @@
 
       <div class="parents-block">
         <p class="parents-role">Novia:</p>
-        <p class="parents-names">Juan Cáceres Pumachoque<br>Carmela Cano Soneco</p>
+        <p class="parents-names">Rene Tinta Ramos<br>Brígida Delfina Quispe Quispe</p>
       </div>
       <div class="parents-block">
         <p class="parents-role">Novio:</p>
-        <p class="parents-names">Juan Cairo Florez<br>Luisa F. Quispe Núñez del Prado</p>
+        <p class="parents-names">Valentin Corimanya Choque <span style="font-style:italic;font-size:0.85em">(falleció)</span><br>Martha Leon Quispe</p>
       </div>
 
       <h2 class="script-heading" style="margin-top:40px">Nuestros padrinos</h2>
@@ -1396,7 +1404,7 @@
           <circle cx="16" cy="9" r="2.5"/>
           <path d="M13 21l2-7h3l2 7"/>
         </svg>
-        <p class="parents-names">Omar Velásquez Figueroa<br>Dora E. Anco Maquera</p>
+        <p class="parents-names">Raul Mamani Alata<br>Epifania Rina Victorio Villafuerte</p>
       </div>
 
       <!-- Padrinos de Aros -->
@@ -1406,7 +1414,7 @@
           <circle cx="15" cy="14" r="5"/>
           <path d="M12 6l-2 3h4l-2-3z"/>
         </svg>
-        <p class="parents-names">Jhon Pacheco Orcotorio<br>Magda Saravia Jihuallanca</p>
+        <p class="parents-names">Santiago Quispe Gutiérrez <span style="font-style:italic;font-size:0.85em">(falleció)</span><br>Alejandrina Curo Cusi</p>
       </div>
 
       <!-- Padrinos de Brindis -->
@@ -1414,11 +1422,11 @@
         <svg class="padrinos-icon" viewBox="0 0 24 24" stroke-width="1.2">
           <path d="M8 22h8M12 15v7M7 3h10l-1 7a4 4 0 0 1-8 0L7 3z"/>
         </svg>
-        <p class="parents-names">Harold I. Quispe Inca<br>Carmen Y. Quispe Núñez del Prado</p>
+        <p class="parents-names">Javier Roger Juli Tairo<br>Susan Laucata Huamán de Juli</p>
       </div>
     </div>
 
-    <!-- Calendario de la boda: SOLO LA SEMANA DEL 23 AL 29 DE NOVIEMBRE 2026 -->
+    <!-- Calendario de la boda: SOLO LA SEMANA DEL 25 AL 31 DE ENERO 2027 -->
     <div class="calendar-section reveal">
       <svg class="floral-divider" viewBox="0 0 260 95" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M130 52 C 85 52, 45 38, 12 48" stroke="#8c6239" stroke-width="1.4" stroke-linecap="round"/>
@@ -1435,7 +1443,7 @@
       </svg>
 
       <p class="quote-text" style="margin-bottom:10px">Tenemos el honor de invitarlos a nuestra boda</p>
-      <div class="calendar-month">Noviembre 2026</div>
+      <div class="calendar-month">Enero 2027</div>
 
       <div class="calendar-week">
         <!-- Encabezados de días -->
@@ -1447,22 +1455,21 @@
         <div class="day-name">Sáb</div>
         <div class="day-name">Dom</div>
 
-        <!-- Únicamente los días de la semana de la boda (23 al 29 de noviembre) -->
-        <div class="day-num">23</div>
-        <div class="day-num">24</div>
+        <!-- Únicamente los días de la semana de la boda (25 al 31 de enero) -->
         <div class="day-num">25</div>
         <div class="day-num">26</div>
+        <div class="day-num">27</div>
+        <div class="day-num">28</div>
+        <div class="day-num">29</div>
+        <div class="day-num">30</div>
 
-        <!-- Día 27 (Viernes) seleccionado con corazón que late -->
+        <!-- Día 31 (Domingo) seleccionado con corazón que late -->
         <div class="day-num day-selected">
-          27
+          31
           <svg class="heart-outline-svg" viewBox="0 0 24 24">
             <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
           </svg>
         </div>
-
-        <div class="day-num">28</div>
-        <div class="day-num">29</div>
       </div>
     </div>
   </section>
@@ -1487,22 +1494,22 @@
         <path d="M32 24v8M29 27h6"/>
       </svg>
       <p class="event-time">09:00 a. m.</p>
-      <p class="event-place">Catedral de Sicuani</p>
-      <a href="https://maps.google.com/?q=Catedral+de+Sicuani" target="_blank" rel="noopener" class="btn-white">Ver ubicación</a>
+      <p class="event-place">Iglesia Adventista del Séptimo Día “Central”</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Iglesia+Adventista+del+S%C3%A9ptimo+D%C3%ADa+Central+Sicuani" target="_blank" rel="noopener" class="btn-white">Ver ubicación</a>
     </div>
 
     <!-- Bloque Ceremonia Civil y Recepción -->
     <div class="event-block">
-      <h2 class="script-heading">Ceremonia Civil y Recepción</h2>
+      <h2 class="script-heading">Recepción</h2>
       <div class="heart-divider"><span>♥</span></div>
       <svg class="event-svg-icon" viewBox="0 0 64 64">
         <circle cx="26" cy="16" r="5"/>
         <circle cx="38" cy="18" r="5"/>
         <path d="M18 54l4-24h10l2 24M34 54l4-20h8l6 20H34zM22 30c-4 4-6 12-4 18"/>
       </svg>
-      <p class="event-time">11:00 a. m.</p>
-      <p class="event-place">Hotel Turistas<br>La Villa Sicuani</p>
-      <a href="https://maps.google.com/?q=Hotel+Turistas+Sicuani" target="_blank" rel="noopener" class="btn-white">Ver ubicación</a>
+      <p class="event-time">12:00 p. m.</p>
+      <p class="event-place">Hotel de Turistas<br>La Villa Sicuani</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Hotel+de+Turistas+La+Villa+Sicuani" target="_blank" rel="noopener" class="btn-white">Ver ubicación</a>
     </div>
 
     <!-- Bloque Dress Code -->
@@ -1512,14 +1519,15 @@
       <svg class="event-svg-icon" viewBox="0 0 64 64">
         <path d="M12 16l6-4h8l6 4v36H12V16zM18 12l4 12 4-12M22 24v28M42 14h8l2 10 8 28H34l8-28 0-10z"/>
       </svg>
-      <p class="dress-code-details">Varones | Terno<br>Mujeres | Vestido elegante</p>
       <p class="avoid-colors-text">Se sugiere evitar estos colores:</p>
       <div class="color-palette">
-        <div class="color-swatch" style="background:#fff"></div>
-        <div class="color-swatch" style="background:#fbf6ee"></div>
-        <div class="color-swatch" style="background:#f3e4cd"></div>
-        <div class="color-swatch" style="background:#ead7c5"></div>
-        <div class="color-swatch" style="background:#e4d0c1"></div>
+        <div class="color-swatch" style="background:#21a9ff"></div>
+        <div class="color-swatch" style="background:#48b7ff"></div>
+        <div class="color-swatch" style="background:#6dc6fe"></div>
+        <div class="color-swatch" style="background:#9bd9fe"></div>
+        <div class="color-swatch" style="background:#e2e4e6"></div>
+        <div class="color-swatch" style="background:#c8c9cc"></div>
+        <div class="color-swatch" style="background:#8f9095"></div>
       </div>
       <p class="adults-only-note">“Aunque nos gustan los niños, esta será una celebración solo para adultos”</p>
     </div>
@@ -1574,7 +1582,7 @@
         </div>
       </div>
 
-      <!-- 11:00 a.m. Ceremonia Civil -->
+      <!-- 12:00 p.m. Recepción -->
       <div class="timeline-item">
         <div class="timeline-content">
           <svg class="timeline-icon" viewBox="0 0 64 64">
@@ -1582,43 +1590,43 @@
             <circle cx="38" cy="20" r="5"/>
             <path d="M18 52l4-22h10l2 22M34 52l4-18h8l6 18H34z"/>
           </svg>
-          <p class="timeline-time">11:00 a. m.</p>
-          <p class="timeline-title">Ceremonia<br>Civil</p>
+          <p class="timeline-time">12:00 p. m.</p>
+          <p class="timeline-title">Recepción</p>
         </div>
       </div>
 
-      <!-- 12:00 p.m. Brindis -->
+      <!-- 01:30 p.m. Brindis -->
       <div class="timeline-item right">
         <div class="timeline-content">
           <svg class="timeline-icon" viewBox="0 0 64 64">
             <path d="M20 14h10l-2 16a6 6 0 0 1-6 0l-2-16zM23 30v16M18 46h10M34 14h10l-2 16a6 6 0 0 1-6 0l-2-16zM41 30v16M36 46h10"/>
           </svg>
-          <p class="timeline-time">12:00 p. m.</p>
-          <p class="timeline-title">Brindis de<br>esposos</p>
+          <p class="timeline-time">01:30 p. m.</p>
+          <p class="timeline-title">Brindis</p>
         </div>
       </div>
 
-      <!-- 01:00 p.m. Almuerzo -->
+      <!-- 02:00 p.m. Almuerzo -->
       <div class="timeline-item">
         <div class="timeline-content">
           <svg class="timeline-icon" viewBox="0 0 64 64">
             <circle cx="32" cy="32" r="14"/>
             <path d="M12 18v28M12 18c4 0 4 8 0 8M52 18v28M49 18v10"/>
           </svg>
-          <p class="timeline-time">01:00 p. m.</p>
+          <p class="timeline-time">02:00 p. m.</p>
           <p class="timeline-title">Almuerzo</p>
         </div>
       </div>
 
-      <!-- 02:00 p.m. Fiesta -->
+      <!-- 02:30 p.m. Música -->
       <div class="timeline-item right" style="margin-bottom:0">
         <div class="timeline-content">
           <svg class="timeline-icon" viewBox="0 0 64 64">
             <circle cx="32" cy="34" r="16"/>
             <path d="M32 8v10M18 28h28M18 40h28M26 19v30M38 19v30"/>
           </svg>
-          <p class="timeline-time">02:00 p. m.</p>
-          <p class="timeline-title">Fiesta, música y<br>diversión</p>
+          <p class="timeline-time">02:30 p. m.</p>
+          <p class="timeline-title">Música</p>
         </div>
       </div>
 
@@ -1640,15 +1648,17 @@
     <h2 class="script-heading">Regalos</h2>
     <div class="heart-divider"><span>♥</span></div>
     <p class="quote-text" style="margin-bottom:20px">
-      Su presencia es nuestro mejor regalo. Si desean tener un detalle con nosotros, hazlo aquí:
+      Su presencia es nuestro mejor regalo. Sin embargo, si desean tener un detalle con nosotros, agradeceremos mucho que sea en efectivo, ya que nuestra estadía será fuera de la ciudad y se nos dificultaría trasladar regalos.<br>
+      ¡Gracias por su comprensión y cariño!
     </p>
     <div class="bank-info">
       <p class="bank-name">BCP</p>
-      <p>Cuenta en soles: 28596257981048</p>
-      <p>CCI soles: 00228519625798104852</p>
+      <p>Cuenta en soles: 28506615528017</p>
+      <p>CCI soles: 00228510661552801755</p>
       <br>
-      <p>Cuenta en dólares: 53315431033119</p>
-      <p>CCI dólares: 00253311543103311988</p>
+      <p class="bank-name">Yape</p>
+      <p>989068051 (Mario Corimanya Leon)</p>
+      <p>910614324 (Karen Melissa Tinta Quispe)</p>
     </div>
   </section>
 
@@ -1663,9 +1673,9 @@
   <section class="rsvp-section reveal">
     <h2 class="script-heading">Confirma tu asistencia</h2>
     <p class="quote-text" style="margin-top:10px;margin-bottom:10px">
-      Nos encantaría contar con tu compañía en este día tan importante. Por favor, confírmanos tu asistencia a través del enlace hasta el 15 de noviembre.
+      Nos encantaría contar con tu compañía en este día tan importante. Por favor, confírmanos tu asistencia a través del enlace hasta el 15 de enero del 2027.
     </p>
-    <a href="https://wa.me/51999999999?text=Hola%2C%20confirmo%20mi%20asistencia%20a%20la%20boda%20de%20Miluska%20y%20Juan%20Rosvelt" target="_blank" rel="noopener" class="btn-terracotta">Confirmar aquí</a>
+    <a href="https://wa.me/51999999999?text=Hola%2C%20confirmo%20mi%20asistencia%20a%20la%20boda%20de%20Karen%20Melissa%20y%20Mario" target="_blank" rel="noopener" class="btn-terracotta">Confirmar aquí</a>
   </section>
 
   <!-- =========================================================
@@ -1698,29 +1708,80 @@
 
     const audioSources = [
       'musica.mp3',
-      'file:///C:/Users/HP/Downloads/musica.mp3',
-      'file:///C:/Users/HP/Descargas/musica.mp3',
       'https://upload.wikimedia.org/wikipedia/commons/transcoded/6/62/Pachelbel%27s_Canon.ogg/Pachelbel%27s_Canon.ogg.mp3',
       'https://upload.wikimedia.org/wikipedia/commons/6/62/Pachelbel%27s_Canon.ogg'
     ];
 
+    const YT_VIDEO_ID = 'OztF4T5FSnQ';   // Fondo musical (YouTube)
+    let ytPlayer = null;
+    let ytReady = false;
+    let ytFailed = false;
     let currentAudioIndex = 0;
     let userWantsMusic = false;
 
     audio.volume = 0.75;
 
+    function usingYouTube() {
+      return ytReady && !ytFailed;
+    }
+
+    function isMusicPlaying() {
+      if (usingYouTube()) {
+        const st = ytPlayer.getPlayerState();
+        return st === 1 || st === 3; // reproduciendo o cargando
+      }
+      return !audio.paused && !audio.ended;
+    }
+
     function syncMusicIcons() {
-      const playing = !audio.paused && !audio.ended;
+      const playing = isMusicPlaying();
       playIcon.style.display = playing ? 'none' : 'block';
       pauseIcon.style.display = playing ? 'block' : 'none';
     }
 
+    /* --- Reproductor de YouTube oculto --- */
+    window.onYouTubeIframeAPIReady = function () {
+      try {
+        ytPlayer = new YT.Player('yt-music-player', {
+          width: '1',
+          height: '1',
+          videoId: YT_VIDEO_ID,
+          playerVars: { playsinline: 1, controls: 0, loop: 1, playlist: YT_VIDEO_ID, rel: 0, modestbranding: 1 },
+          events: {
+            onReady: () => {
+              ytReady = true;
+              ytPlayer.setVolume(75);
+              if (userWantsMusic) ytPlayer.playVideo();
+              syncMusicIcons();
+            },
+            onStateChange: syncMusicIcons,
+            onError: () => {
+              ytFailed = true;
+              ytReady = false;
+              if (userWantsMusic) startFallbackAudio();
+            }
+          }
+        });
+      } catch (err) {
+        ytFailed = true;
+      }
+    };
+
+    (function loadYouTubeAPI() {
+      const s = document.createElement('script');
+      s.src = 'https://www.youtube.com/iframe_api';
+      s.onerror = () => { ytFailed = true; };
+      document.head.appendChild(s);
+    })();
+
+    /* --- Respaldo: etiqueta <audio> con varias fuentes --- */
     audio.addEventListener('play', syncMusicIcons);
     audio.addEventListener('playing', syncMusicIcons);
     audio.addEventListener('pause', syncMusicIcons);
     audio.addEventListener('ended', syncMusicIcons);
 
     audio.addEventListener('error', () => {
+      if (usingYouTube()) return;
       currentAudioIndex++;
       if (currentAudioIndex < audioSources.length) {
         audio.src = audioSources[currentAudioIndex];
@@ -1731,33 +1792,42 @@
       }
     });
 
-    function tryPlayMusic() {
-      userWantsMusic = true;
-      if (audio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
+    function startFallbackAudio() {
+      if (audio.networkState === HTMLMediaElement.NETWORK_EMPTY || audio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE || !audio.getAttribute('src')) {
         currentAudioIndex = 0;
         audio.src = audioSources[currentAudioIndex];
         audio.load();
       }
       const playPromise = audio.play();
       if (playPromise !== undefined) {
-        playPromise
-          .then(() => syncMusicIcons())
-          .catch(() => syncMusicIcons());
+        playPromise.then(syncMusicIcons).catch(syncMusicIcons);
       }
+    }
+
+    function tryPlayMusic() {
+      userWantsMusic = true;
+      if (usingYouTube()) {
+        ytPlayer.playVideo();
+        syncMusicIcons();
+      } else if (ytFailed) {
+        startFallbackAudio();
+      }
+      // Si YouTube aún está cargando, empezará solo en onReady.
     }
 
     function pauseMusic() {
       userWantsMusic = false;
+      if (usingYouTube()) ytPlayer.pauseVideo();
       audio.pause();
       syncMusicIcons();
     }
 
     musicToggleBtn.addEventListener('click', (e) => {
       e.stopPropagation();
-      if (audio.paused) {
-        tryPlayMusic();
-      } else {
+      if (isMusicPlaying()) {
         pauseMusic();
+      } else {
+        tryPlayMusic();
       }
     });
 
@@ -1874,8 +1944,8 @@
       }, 380);
     });
 
-    /* 5. Lógica de la cuenta regresiva (27 de noviembre de 2026 a las 09:00 a.m.) */
-    const weddingDate = new Date(2026, 10, 27, 9, 0, 0).getTime();
+    /* 5. Lógica de la cuenta regresiva (31 de enero de 2027 a las 09:00 a.m.) */
+    const weddingDate = new Date(2027, 0, 31, 9, 0, 0).getTime();
 
     function updateCountdown() {
       const now = Date.now();
