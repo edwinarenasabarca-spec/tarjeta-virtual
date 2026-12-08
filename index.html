@@ -826,20 +826,21 @@
        FOTO ENMARCADA INTERMEDIA
        ========================================================= */
     .framed-photo-container {
-  width: 300px; /* O el ancho de tu marco (ej. 100%, 400px, etc.) */
-  height: 400px; /* O el alto de tu marco */
-  overflow: hidden; /* Evita que la imagen sobresalga */
+  width: 100%;          /* Ocupa todo el ancho disponible en pantallas pequeñas */
+  max-width: 400px;     /* Evita que se haga gigante en computadoras */
+  aspect-ratio: 3 / 4;  /* Mantiene la proporción del marco (ej. 3/4 vertical, 16/9 horizontal, 1/1 cuadrado) */
+  margin: 0 auto;       /* Centra el marco horizontalmente */
+  overflow: hidden;
   position: relative;
 }
 
 .framed-photo-container img {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Llena todo el marco recortando el exceso sin estirar la foto */
-  object-position: center; /* Centra la imagen dentro del marco */
-  display: block; /* Elimina un pequeño espacio vacío inferior por defecto en imágenes */
+  object-fit: cover;    /* Rellena el marco sin deformar la foto */
+  object-position: center;
+  display: block;
 }
-
     /* =========================================================
        SECCIÓN ARCO TERRACOTA (CEREMONIA, RECEPCIÓN, DRESS CODE)
        ========================================================= */
