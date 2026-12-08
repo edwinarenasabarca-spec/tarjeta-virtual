@@ -1012,6 +1012,25 @@
       margin-bottom: clamp(24px, 5vw, 35px);
     }
 
+    /* Punto sobre la línea central al final de cada hora del programa */
+    .timeline-item::after {
+      content: '';
+      position: absolute;
+      left: 50%;
+      bottom: calc(clamp(24px, 5vw, 35px) / -2 - 5px);
+      transform: translateX(-50%);
+      width: 10px;
+      height: 10px;
+      background: #7c3f2c;
+      border-radius: 50%;
+      z-index: 2;
+    }
+
+    /* El último ítem ya tiene su punto final (.timeline-dot-bottom) */
+    .timeline-item:nth-last-child(2)::after {
+      display: none;
+    }
+
     .timeline-item.right {
       justify-content: flex-start;
       padding-right: 0;
