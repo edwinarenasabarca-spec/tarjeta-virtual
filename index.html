@@ -48,8 +48,8 @@
       color: var(--text-dark);
       overflow-x: hidden;
       width: 100%;
-      background-color: #ebebeb;
-      background-image: url('fondo-continuoE.jpg');
+      background-color: #efefef;
+      background-image: url('fondo-continuo.jpg');
       background-size: 100% auto;
       background-position: center top;
       background-repeat: repeat-y;
@@ -201,6 +201,13 @@
       aspect-ratio: 1 / 1.05;
       object-fit: cover;
       display: block;
+    }
+
+    /* Foto vertical completa (sin recortar) dentro del marco */
+    .polaroid-left img {
+      object-fit: contain;
+      object-position: center;
+      background: #fff;
     }
 
     /* Polaroid izquierda con animación en abanico */
@@ -1558,7 +1565,7 @@
     <svg class="torn-top-svg" preserveAspectRatio="none" viewBox="0 0 1200 60">
       <path d="M0 0H1200V25L1120 38 1040 18 950 42 860 25 780 45 690 22 600 40 510 20 420 45 330 28 240 50 150 25 70 42 0 25Z"/>
     </svg>
-    <img src="1.png" alt="Novios celebrando">
+    <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1400&q=80" alt="Novios celebrando">
     <svg class="torn-bottom-svg" preserveAspectRatio="none" viewBox="0 0 1200 60">
       <path d="M0 60H1200V30L1110 15 1020 38 940 18 850 40 760 20 670 42 580 18 490 38 400 15 310 35 220 18 130 40 50 22 0 38Z"/>
     </svg>
