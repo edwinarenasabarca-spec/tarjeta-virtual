@@ -988,36 +988,40 @@
        FOTO CON BORDES EFECTO PAPEL RASGADO
        ========================================================= */
     .torn-photo-wrapper {
+      --torn-h: clamp(24px, 5vw, 45px);
       position: relative;
       max-width: 950px;
       margin: 0 auto;
       overflow: hidden;
+      /* Franjas arriba y abajo para que la foto completa quede libre del borde rasgado */
+      padding: calc(var(--torn-h) * 0.6) 0;
+      background: linear-gradient(to bottom, var(--brand) 50%, var(--cream-bg) 50%);
     }
 
     .torn-top-svg {
       position: absolute;
-      top: -1px;
+      top: calc(var(--torn-h) * -0.4);
       left: 0;
       width: 100%;
-      height: clamp(24px, 5vw, 45px);
+      height: var(--torn-h);
       z-index: 2;
       fill: var(--brand);
     }
 
     .torn-bottom-svg {
       position: absolute;
-      bottom: -1px;
+      bottom: calc(var(--torn-h) * -0.4);
       left: 0;
       width: 100%;
-      height: clamp(24px, 5vw, 45px);
+      height: var(--torn-h);
       z-index: 2;
       fill: var(--cream-bg);
     }
 
+    /* La foto se muestra completa, sin recortes */
     .torn-photo-wrapper img {
       width: 100%;
-      height: clamp(280px, 55vw, 550px);
-      object-fit: cover;
+      height: auto;
       display: block;
     }
 
