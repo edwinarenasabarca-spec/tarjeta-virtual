@@ -989,18 +989,34 @@
        ========================================================= */
     .torn-photo-wrapper {
       --torn-h: clamp(24px, 5vw, 45px);
+      --torn-photo: url('1 (25 de 157).jpg');
       position: relative;
       max-width: 950px;
       margin: 0 auto;
       overflow: hidden;
-      /* Franjas arriba y abajo para que la foto completa quede libre del borde rasgado */
-      padding: calc(var(--torn-h) * 0.6) 0;
-      background: linear-gradient(to bottom, var(--brand) 50%, var(--cream-bg) 50%);
+      /* Franjas arriba y abajo: así el borde rasgado queda sobre ellas y no tapa la foto */
+      padding: var(--torn-h) 0;
     }
+
+    /* Las franjas son un reflejo de la foto, para que el borde rasgado se vea sobre la imagen */
+    .torn-photo-wrapper::before,
+    .torn-photo-wrapper::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: var(--torn-h);
+      background-image: var(--torn-photo);
+      background-size: 100% auto;
+      background-repeat: no-repeat;
+      z-index: 1;
+    }
+    .torn-photo-wrapper::before { top: 0; background-position: center top; transform: scaleY(-1); }
+    .torn-photo-wrapper::after  { bottom: 0; background-position: center bottom; transform: scaleY(-1); }
 
     .torn-top-svg {
       position: absolute;
-      top: calc(var(--torn-h) * -0.4);
+      top: -1px;
       left: 0;
       width: 100%;
       height: var(--torn-h);
@@ -1010,7 +1026,7 @@
 
     .torn-bottom-svg {
       position: absolute;
-      bottom: calc(var(--torn-h) * -0.4);
+      bottom: -1px;
       left: 0;
       width: 100%;
       height: var(--torn-h);
@@ -1020,6 +1036,7 @@
 
     /* La foto se muestra completa, sin recortes */
     .torn-photo-wrapper img {
+      position: relative;
       width: 100%;
       height: auto;
       display: block;
